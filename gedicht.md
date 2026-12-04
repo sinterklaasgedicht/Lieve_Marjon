@@ -1,21 +1,7 @@
-Bla
+Wat heeft de Sint gehoord<br>
+Blijf jij definitief bij IJsselheem aan boord<br>
+Ze hebben je contract omgezet een eentje voor onbepaalde tijd<br>
+Wat vind de Sint dat fijn voor je meid
 
-bla
-
-bla
-
-bla
-
-<br>
-
-Bla
-
-bla
-
-bla
-
-bla
-
-<br>
 
 Groet van Sint en Piet!
