@@ -21,11 +21,26 @@ En blijf je praten op een vriendelijke toon
 Dit jaar ben je ook weer met je hobby bezig geweest<br>
 Het creatief bezig zijn met bloemen was weer een feest<br>
 In een handomdraai heb je een mooi stuk klaar<br>
-Nu met veel eucalyptus, daar ruikt het hele huis naar
+Nu met veel eucalyptus, daar ruikt nu het hele huis naar
 
-<br>
-<br>
-<br>
+Ook heb je Tina en Willy geassisteerd bij hun creatie<br>
+En uitleg gegeven bij het kiezen van de decoratie<br>
+En die dan op de juiste plek steekt, zonder dat hij anderen verdringt<br>
+Zodat het complete kerststuk er uit springt
 
+Nu maakt Sint een stap naar het cadeau<br>
+Iets voor je favoriete drank, en dat is geen espresso<br>
+Jij bent een echte theeleut<br>
+Maar wel voorzien van melk, een hele scheut
+
+Het graagst drink je de thee van Simon Lévelt<br>
+Die je kop voor kop in je theeglas hevelt<br>
+Je zet de thee per pot<br>
+Die natuurlijk niet koud worden mot
+
+Om de pot dus heet te houden bij jou<br>
+Is Piet dit cadeau gaan halen in de kou<br>
+Vul hiermee je voorraad maar lekker aan, oké<br>
+En blijf genieten van die lekkere hete thee
 
 Groet van Sint en Piet!
